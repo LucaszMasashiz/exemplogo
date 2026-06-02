@@ -183,7 +183,7 @@ p{
 	</div>
 
 	<a href="/status" class="btn">
-		Integrator Host - PAINEL ICP
+		Integrator Host - PAINEL ICP!
 	</a>
 
 </div>
